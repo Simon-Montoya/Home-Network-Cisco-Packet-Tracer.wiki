@@ -87,6 +87,7 @@ https://www.youtube.com/watch?v=WAihcBkF8UM&t=3s&ab_channel=Josu%C3%A9Fortis. [A
 [6] KIO Networks, "¿Qué son y para qué sirven los protocolos de comunicación de redes? " KIO Networks Blog. [Online]. Available: https://www.kio.tech/blog/data-center/protocolos-de-comunicaci%C3%B3n-de-redes#:~:text=Un%20protocolo%20es%20un%20conjunto,a%20trav%C3%A9s%20de%20una%20red.. [Accessed: Feb. 17, 2024].
 
 [7] Lucidchart, "¿Qué es un modelo de base de datos?" Lucidchart Blog. [Online]. Available: https://www.lucidchart.com/pages/es/que-es-un-modelo-de-base-de-datos#:~:text=El%20modelo%20de%20red%20se,con%20conjuntos%20de%20registros%20relacionados.. [Accessed: Feb. 17, 2024].
+
 [8] ReactiveProgramming.io, "Estilos Arquitectónicos: Cliente-Servidor," ReactiveProgramming.io Blog. [Online]. Available: https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor. [Accessed: Feb. 17, 2024].
 
 [9] Alestra, "Los diferentes tipos de redes y sus usos," Alestra Blog. [Online]. Available: https://www.alestra.mx/blog/los-diferentes-tipos-de-redes-y-sus-usos. [Accessed: Feb. 17, 2024].
