@@ -1,5 +1,5 @@
 
-### Documentación sobre el Desarrollo
+# Documentación sobre el Desarrollo
 **María Alejandra Cabrera, Juan Felipe Gómez, Simon Montoya**
 
 ## Elementos de red
@@ -39,6 +39,8 @@ La red utiliza varios protocolos para comunicarse y transmitir datos, los cuales
 
 Hay 2 PC conectados al Switch 1, y 2 PC conectadas al Switch 2, lo que proporciona conectividad por cable para los dispositivos de escritorio, también hay un Access Point que da conectividad inalámbrica para un smartphone, una tablet y una laptop.
 
+![WhatsApp Image 2024-02-18 at 6 17 28 PM](https://github.com/Simon-Montoya/Home-Network-Cisco-Packet-Tracer/assets/159563090/fed8e840-08a9-4f05-a6a6-f2e45460b1ad)
+                 _**Topologia de la red local**_
 ### 2. Interconexión de dispositivos:
 
 El Switch 1 y el Access Point están conectados al Switch 2, lo cual permite la interconexión entre los dispositivos conectados a esos switches.
@@ -70,23 +72,28 @@ Uno de los principales desafíos encontrados fue la configuración de los dispos
 
 ## Referencias
 
-[1] 3Blue1Brown, "What is Machine Learning?" YouTube, 2017. [Online]. Available: https://www.youtube.com/watch?v=FA0D6bQjPg4. [Accessed: Feb. 17, 2024].
+[1] CARLOS ALEJANDRO FLORES, "1125 - CREAR UNA RED SIMPLE CON PACKET TRACER" YouTube, 2020. [Online]. Available: https://www.youtube.com/watch?v=FA0D6bQjPg4&ab_channel=CARLOSALEJANDROFLORESHILAZACA [Accessed: Feb. 17, 2024].
 
-[2] WIRED, "Quantum Computing Expert Explains One Concept in 5 Levels of Difficulty," YouTube, 2020. [Online]. Available: https://www.youtube.com/watch?v=LeS9eeKYRI0. [Accessed: Feb. 17, 2024].
+[2] MasterHeHeGar, "18 - Cómo crear una Red Inalámbrica simple en Packet Tracer (CyERD)" YouTube, 2012. [Online]. Available: https://www.youtube.com/watch?v=LeS9eeKYRI0&ab_channel=MasterHeHeGar. [Accessed: Feb. 17, 2024].
 
-[3] Kurzgesagt – In a Nutshell, "The Black Hole Bomb and Black Hole Civilizations," YouTube, 2019. [Online]. Available: https://www.youtube.com/watch?v=qRKTaR3jiGg&t=7s. [Accessed: Feb. 17, 2024].
+[3] Josué Fortis, "Clase 3 - Red inalámbrica WIFI con Access Point con Cisco Packet Tracer" YouTube, 2017. [Online]. Available: 
+https://www.youtube.com/watch?v=qRKTaR3jiGg&t=7s&ab_channel=Josu%C3%A9Fortis. [Accessed: Feb. 17, 2024].
 
-[4] Code.org, "How Does the Internet Work?" YouTube, 2017. [Online]. Available: https://www.youtube.com/watch?v=WAihcBkF8UM. [Accessed: Feb. 17, 2024].
-Artículos en línea:
+[4] Josué Fortis, "Clase 2 - Red local con Cisco Packet Tracer" YouTube, 2017. [Online]. Available: 
+https://www.youtube.com/watch?v=qRKTaR3jiGg&t=7s&ab_channel=Josu%C3%A9Fortis. [Accessed: Feb. 17, 2024].
 
-[5] Cloudflare, "Open Systems Interconnection Model (OSI)," Cloudflare. [Online]. Available: https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/. [Accessed: Feb. 17, 2024].
+[5] Cloudflare, "¿Qué es el modelo OSI?" Cloudflare. [Online]. Available: https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/. [Accessed: Feb. 17, 2024].
 
-[6] KIO Networks, "Protocolos de comunicación de redes," KIO Networks Blog. [Online]. Available: https://www.kio.tech/blog/data-center/protocolos-de-comunicaci%C3%B3n-de-redes#:~:text=Un%20protocolo%20es%20un%20conjunto,a%20trav%C3%A9s%20de%20una%20red.. [Accessed: Feb. 17, 2024].
+[6] KIO Networks, "¿Qué son y para qué sirven los protocolos de comunicación de redes? " KIO Networks Blog. [Online]. Available: https://www.kio.tech/blog/data-center/protocolos-de-comunicaci%C3%B3n-de-redes#:~:text=Un%20protocolo%20es%20un%20conjunto,a%20trav%C3%A9s%20de%20una%20red.. [Accessed: Feb. 17, 2024].
 
 [7] Lucidchart, "¿Qué es un modelo de base de datos?" Lucidchart Blog. [Online]. Available: https://www.lucidchart.com/pages/es/que-es-un-modelo-de-base-de-datos#:~:text=El%20modelo%20de%20red%20se,con%20conjuntos%20de%20registros%20relacionados.. [Accessed: Feb. 17, 2024].
 [8] ReactiveProgramming.io, "Estilos Arquitectónicos: Cliente-Servidor," ReactiveProgramming.io Blog. [Online]. Available: https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor. [Accessed: Feb. 17, 2024].
 
 [9] Alestra, "Los diferentes tipos de redes y sus usos," Alestra Blog. [Online]. Available: https://www.alestra.mx/blog/los-diferentes-tipos-de-redes-y-sus-usos. [Accessed: Feb. 17, 2024].
+
+[10] OSCAR BLANCARTE,"Arquitectura Cliente-Servidor" OSCAR BLANCARTE Blog. [Online]. Available: https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor. [Accessed: Feb. 17, 2024].
+
+
 
 
 
