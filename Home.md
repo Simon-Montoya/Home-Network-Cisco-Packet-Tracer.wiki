@@ -94,6 +94,8 @@ https://www.youtube.com/watch?v=WAihcBkF8UM&t=3s&ab_channel=Josu%C3%A9Fortis. [A
 
 [10] OSCAR BLANCARTE,"Arquitectura Cliente-Servidor" OSCAR BLANCARTE Blog. [Online]. Available: https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor. [Accessed: Feb. 17, 2024].
 
+[11] Skills for all. "Exploring Networking with Cisco Packet Tracer." [Online]. Available: https://skillsforall.com/course/exploring-networking-cisco-packet-tracer?courseLang=en-US. [Accessed: Feb. 17, 2024].
+
 
 
 
