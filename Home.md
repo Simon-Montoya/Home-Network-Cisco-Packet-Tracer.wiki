@@ -80,7 +80,7 @@ Uno de los principales desafíos encontrados fue la configuración de los dispos
 https://www.youtube.com/watch?v=qRKTaR3jiGg&t=7s&ab_channel=Josu%C3%A9Fortis. [Accessed: Feb. 17, 2024].
 
 [4] Josué Fortis, "Clase 2 - Red local con Cisco Packet Tracer" YouTube, 2017. [Online]. Available: 
-https://www.youtube.com/watch?v=qRKTaR3jiGg&t=7s&ab_channel=Josu%C3%A9Fortis. [Accessed: Feb. 17, 2024].
+https://www.youtube.com/watch?v=WAihcBkF8UM&t=3s&ab_channel=Josu%C3%A9Fortis. [Accessed: Feb. 17, 2024].
 
 [5] Cloudflare, "¿Qué es el modelo OSI?" Cloudflare. [Online]. Available: https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/. [Accessed: Feb. 17, 2024].
 
