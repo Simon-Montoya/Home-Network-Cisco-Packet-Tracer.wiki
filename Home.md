@@ -1,6 +1,9 @@
 
 # Documentación sobre el Desarrollo
 **María Alejandra Cabrera, Juan Felipe Gómez, Simon Montoya**
+### Video de explicación de la red
+
+https://www.youtube.com/watch?v=UUVTdUCKN9g&ab_channel=MaleCabrera
 
 ## Elementos de red
 
